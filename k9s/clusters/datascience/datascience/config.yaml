@@ -1,7 +1,7 @@
 k9s:
   cluster: datascience
   namespace:
-    active: protostellar
+    active: peter-gaultney
     lockFavorites: true
     favorites:
       - peter-gaultney
